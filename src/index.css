@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+:root {
+  --background: #111214;
+  --foreground: #ffffff;
+  --surface: #17181c;
+  --surface-elevated: #1d1f24;
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-hover: rgba(255, 255, 255, 0.16);
+  --muted: #94a3b8;
+  --accent-pink: #f472b6;
+  --accent-blue: #7dd3fc;
+  --font-merriweather: "Merriweather", Georgia, serif;
+  --font-plus-jakarta: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-plus-jakarta);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-serif-display {
+  font-family: var(--font-merriweather);
+}
+
+.font-sans-ui {
+  font-family: var(--font-plus-jakarta);
+}
+
+/* Subtle Rovor-inspired ambient glow */
+.ambient-glow {
+  background:
+    radial-gradient(600px circle at 15% 0%, rgba(244, 114, 182, 0.07), transparent 60%),
+    radial-gradient(600px circle at 85% 5%, rgba(125, 211, 252, 0.07), transparent 60%);
+}
+
+.card-surface {
+  background-color: var(--surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 16px;
+}
+
+.card-surface-hover:hover {
+  border-color: var(--border-hover);
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #111214;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.14);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.24);
+}
